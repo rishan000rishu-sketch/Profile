@@ -1,5 +1,6 @@
 <h1 align="center">Hi 👋, I'm Muhammed Rishan T</h1>
 <h3 align="center">Aspiring Data Science</h3><br>
+
 - 🌱 I’m currently learning **Python, Sql, Excel**
 
 - 👨‍💻 All of my projects are available at [https://github.com/rishan000rishu-sketch](https://github.com/rishan000rishu-sketch)
