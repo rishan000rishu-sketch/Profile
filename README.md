@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Muhammed Rishan T</h1>
 <h3 align="center">Data Scientist</h3><br>
 
-- 🌱 I’m currently learning **Python, Sql, Excel**
+- I’m currently learning **Python, Sql, Exploratory Data analysis & Machine Learning**
 
-- 👨‍💻 All of my projects are available at [https://github.com/rishan000rishu-sketch](https://github.com/rishan000rishu-sketch)
+- All of my projects are available at [https://github.com/rishan000rishu-sketch](https://github.com/rishan000rishu-sketch)
 
-- 📫 How to reach me **rishan000rishu@gmail.com**
+- How to reach me **rishan000rishu@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
