@@ -3,7 +3,7 @@
 
 - I’m currently learning **Python, Sql, Exploratory Data analysis & Machine Learning**
 
-- All of my projects are available at [https://github.com/rishan000rishu-sketch](https://github.com/rishan000rishu-sketch)
+- All of my projects are available at [https://github.com/rishan000rishu-sketch](https://github.com/rishan000rishu-sketch?tab=repositories)
 
 - How to reach me **rishan000rishu@gmail.com**
 
